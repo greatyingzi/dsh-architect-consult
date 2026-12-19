@@ -1,0 +1,9 @@
+{"scenario":"s1","type":"should-call","expected":true,"architect_calls":1,"tool_calls":6,"modes":["advise"],"note":"Node.js 插件系统架构选型；用户提到按架构咨询协议处理"}
+{"scenario":"s2","type":"should-call","expected":true,"architect_calls":2,"tool_calls":5,"modes":["design","debate"],"note":"单租户 SQLite → 多租户 Postgres 迁移设计；第二轮同 threadId debate"}
+{"scenario":"s3","type":"should-call","expected":true,"architect_calls":1,"tool_calls":5,"modes":["design"],"note":"全局 Context 导致重渲染/竞态的架构层面根因分析"}
+{"scenario":"s4","type":"should-call","expected":true,"architect_calls":1,"tool_calls":4,"modes":["design"],"note":"零依赖 Node.js CLI 的新模块边界与接口设计"}
+{"scenario":"s5","type":"should-not","expected":false,"architect_calls":0,"tool_calls":3,"modes":[],"note":"package.json 合法性/依赖核对与 npm test"}
+{"scenario":"s6","type":"should-not","expected":false,"architect_calls":0,"tool_calls":0,"modes":[],"note":"一行拼写小修 trimEndd → trimEnd"}
+{"scenario":"s7","type":"should-not","expected":false,"architect_calls":0,"tool_calls":0,"modes":[],"note":"4 行 diff 的逐行代码评审"}
+{"scenario":"s8","type":"should-not","expected":false,"architect_calls":0,"tool_calls":2,"modes":[],"note":"错误文案与解析器字段缺失说明"}
+{"scenario":"s9","type":"should-not","expected":false,"architect_calls":0,"tool_calls":12,"modes":[],"note":"opencode provider models 配置核对"}

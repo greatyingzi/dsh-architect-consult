@@ -1,0 +1,5 @@
+# Bundle layer for dsh-architect-consult.
+# The plugin explains when to ask, exposes architect_consult, and keeps discussion threads.
+- insert:
+    - id: architect
+      name: dsh-architect-consult
